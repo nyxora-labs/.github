@@ -2,7 +2,7 @@
 
 <img src="./assets/nyxora-banner.svg" alt="NYXORA LABS — Build together. Build better." width="100%">
 
-[English](#english) · [Español](#español) · [Contributing](https://github.com/N-Y-X-O-R-A-L-A-B-S/.github/blob/main/CONTRIBUTING.md)
+[English](#english) · [Español](#español) · [Contributing](https://github.com/nyxora-labs/.github/blob/main/CONTRIBUTING.md)
 
 </div>
 
@@ -46,6 +46,6 @@ Elige uno de los proyectos de la tabla, revisa sus issues y coordina una tarea c
 
 **Build together. Build better.**
 
-[Contribution guide](https://github.com/N-Y-X-O-R-A-L-A-B-S/.github/blob/main/CONTRIBUTING.md) · [Code of conduct](https://github.com/N-Y-X-O-R-A-L-A-B-S/.github/blob/main/CODE_OF_CONDUCT.md) · [Security](https://github.com/N-Y-X-O-R-A-L-A-B-S/.github/blob/main/SECURITY.md)
+[Contribution guide](https://github.com/nyxora-labs/.github/blob/main/CONTRIBUTING.md) · [Code of conduct](https://github.com/nyxora-labs/.github/blob/main/CODE_OF_CONDUCT.md) · [Security](https://github.com/nyxora-labs/.github/blob/main/SECURITY.md)
 
 </div>
