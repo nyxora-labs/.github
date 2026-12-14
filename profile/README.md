@@ -38,7 +38,7 @@
 <br><strong>♠ OBEY</strong><br><sub>Comunidad y música compartida en Discord.</sub><br><a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER">Explorar el proyecto ↗</a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://raw.githubusercontent.com/nyxora-labs/OguriCap-Bot/main/assets/readme-hero.svg" width="100%" alt="OguriCap Bot — WhatsApp automation"></a>
+<a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://raw.githubusercontent.com/nyxora-labs/OguriCap-Bot/main/frontend-next/public/oguricap-avatar.png" width="150" alt="Avatar de OguriCap Bot"></a>
 <br><strong>🌟 OguriCap Bot</strong><br><sub>Plugins, herramientas y administración para WhatsApp.</sub><br><a href="https://github.com/nyxora-labs/OguriCap-Bot">Explorar el proyecto ↗</a>
 </td>
 </tr>
