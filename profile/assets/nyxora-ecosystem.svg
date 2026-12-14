@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Nyxora Labs project constellation</title>
+<desc id="desc">Four connected projects: OBEY, OguriCap Bot, NyxLink and MelodiaAPI.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11111B"/><stop offset="1" stop-color="#211A3A"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7158D8" stop-opacity=".18"/><stop offset=".5" stop-color="#B6A4FF" stop-opacity=".9"/><stop offset="1" stop-color="#7158D8" stop-opacity=".18"/></linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#B6A4FF" stroke-opacity=".055"/></pattern>
+</defs>
+<rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+<text x="600" y="54" text-anchor="middle" fill="#C7B9FF" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="5">NYXORA LABS  ·  PROJECT ECOSYSTEM</text>
+<path d="M210 220H990M600 145V220M600 220V300" fill="none" stroke="url(#line)" stroke-width="2"/>
+<circle cx="600" cy="220" r="16" fill="#B6A4FF" opacity=".18" filter="url(#glow)"/>
+<circle cx="600" cy="220" r="6" fill="#E7E0FF"/>
+<g font-family="Arial,sans-serif">
+  <g transform="translate(60 128)">
+    <rect width="250" height="184" rx="18" fill="#171625" stroke="#5F50A1" stroke-opacity=".8"/>
+    <circle cx="30" cy="34" r="7" fill="#B6A4FF"/><text x="50" y="40" fill="#F3F0FF" font-size="20" font-weight="700">OBEY</text>
+    <text x="22" y="82" fill="#C9C3DE" font-size="14">Discord · música · comunidad</text>
+    <path d="M22 112H228" stroke="#6B5CA8" stroke-opacity=".5"/>
+    <text x="22" y="146" fill="#9E91D6" font-size="11" font-weight="700" letter-spacing="2">APP + WEB PLAYER</text>
+    <text x="22" y="166" fill="#8D879F" font-size="11">01 / EXPERIENCE</text>
+  </g>
+  <g transform="translate(330 128)">
+    <rect width="250" height="184" rx="18" fill="#171625" stroke="#5F50A1" stroke-opacity=".8"/>
+    <circle cx="30" cy="34" r="7" fill="#B6A4FF"/><text x="50" y="40" fill="#F3F0FF" font-size="18" font-weight="700">OguriCap Bot</text>
+    <text x="22" y="82" fill="#C9C3DE" font-size="14">WhatsApp · automatización</text>
+    <path d="M22 112H228" stroke="#6B5CA8" stroke-opacity=".5"/>
+    <text x="22" y="146" fill="#9E91D6" font-size="11" font-weight="700" letter-spacing="2">BOT + PANEL</text>
+    <text x="22" y="166" fill="#8D879F" font-size="11">02 / AUTOMATION</text>
+  </g>
+  <g transform="translate(620 128)">
+    <rect width="250" height="184" rx="18" fill="#171625" stroke="#5F50A1" stroke-opacity=".8"/>
+    <circle cx="30" cy="34" r="7" fill="#B6A4FF"/><text x="50" y="40" fill="#F3F0FF" font-size="20" font-weight="700">NyxLink</text>
+    <text x="22" y="82" fill="#C9C3DE" font-size="14">SDK · Lavalink · NodeLink</text>
+    <path d="M22 112H228" stroke="#6B5CA8" stroke-opacity=".5"/>
+    <text x="22" y="146" fill="#9E91D6" font-size="11" font-weight="700" letter-spacing="2">AUDIO INFRASTRUCTURE</text>
+    <text x="22" y="166" fill="#8D879F" font-size="11">03 / AUDIO SYSTEMS</text>
+  </g>
+  <g transform="translate(890 128)">
+    <rect width="250" height="184" rx="18" fill="#171625" stroke="#5F50A1" stroke-opacity=".8"/>
+    <circle cx="30" cy="34" r="7" fill="#B6A4FF"/><text x="50" y="40" fill="#F3F0FF" font-size="20" font-weight="700">MelodíaAPI</text>
+    <text x="22" y="82" fill="#C9C3DE" font-size="14">APIs para bots y aplicaciones</text>
+    <path d="M22 112H228" stroke="#6B5CA8" stroke-opacity=".5"/>
+    <text x="22" y="146" fill="#9E91D6" font-size="11" font-weight="700" letter-spacing="2">MULTI-PROVIDER TOOLS</text>
+    <text x="22" y="166" fill="#8D879F" font-size="11">04 / DEVELOPER TOOLS</text>
+  </g>
+</g>
+<text x="600" y="372" text-anchor="middle" fill="#B8B2CB" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">OPEN SOURCE  ·  BUILT IN THE OPEN  ·  MADE TO BE MAINTAINED</text>
+</svg>
