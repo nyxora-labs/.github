@@ -38,7 +38,7 @@
 <br><strong>♠ OBEY</strong><br><sub>Comunidad y música compartida en Discord.</sub><br><a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER">Explorar el proyecto ↗</a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://raw.githubusercontent.com/nyxora-labs/OguriCap-Bot/master/assets/readme-hero.svg" width="100%" alt="OguriCap Bot — WhatsApp automation"></a>
+<a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://raw.githubusercontent.com/nyxora-labs/OguriCap-Bot/main/assets/readme-hero.svg" width="100%" alt="OguriCap Bot — WhatsApp automation"></a>
 <br><strong>🌟 OguriCap Bot</strong><br><sub>Plugins, herramientas y administración para WhatsApp.</sub><br><a href="https://github.com/nyxora-labs/OguriCap-Bot">Explorar el proyecto ↗</a>
 </td>
 </tr>
@@ -71,7 +71,16 @@
 - **Respetamos el ritmo de cada persona.** La colaboración es voluntaria y coordinada según disponibilidad, experiencia e interés.
 - **Aprendemos en equipo.** Las revisiones deben explicar y ayudar; no son solo una aprobación.
 
-## ↗ ¿Querés sumarte?
+## ⌁ Empezá por el proyecto que te interesa
+
+| Quiero… | Entrar por… | Primer paso |
+| :-- | :-- | :-- |
+| Crear un bot musical de Discord | [NyxLink](https://github.com/nyxora-labs/NyxLink) | Instalá el cliente y seguí el ejemplo de Discord.js. |
+| Manejar una comunidad de Discord | [OBEY](https://github.com/nyxora-labs/OBEY-YOUR-MASTER) | Revisá los comandos y probá el bot en un servidor de desarrollo. |
+| Gestionar un bot de WhatsApp | [OguriCap Bot](https://github.com/nyxora-labs/OguriCap-Bot) | Abrí la guía de instalación y vinculá un dispositivo de prueba. |
+| Integrar búsquedas y multimedia | [MelodíaAPI](https://github.com/nyxora-labs/MelodiaAPI) | Levantá la API y explorá la referencia interactiva. |
+
+## ✳ Colabora
 
 Elegí un proyecto, mirá sus issues y contanos qué te gustaría aportar. Antes de empezar, acordamos el alcance y quién puede acompañarte.
 
