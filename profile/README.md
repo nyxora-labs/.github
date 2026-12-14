@@ -20,21 +20,21 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER"><img src="https://raw.githubusercontent.com/nyxora-labs/OBEY-YOUR-MASTER/master/assets/readme-hero.svg" width="100%" alt="OBEY — Discord community and shared music"></a>
+<a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER"><img src="https://raw.githubusercontent.com/nyxora-labs/OBEY-YOUR-MASTER/master/assets/readme-cover.webp" width="100%" alt="OBEY — Discord community and shared music"></a>
 <br><strong>♠ OBEY</strong><br><sub>Comunidad y música compartida en Discord.</sub><br><a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER">Explorar el proyecto ↗</a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://raw.githubusercontent.com/nyxora-labs/OguriCap-Bot/main/assets/readme-chat.svg" width="100%" alt="Avatar de OguriCap Bot"></a>
+<a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://raw.githubusercontent.com/nyxora-labs/OguriCap-Bot/main/assets/readme-cover.webp" width="100%" alt="Avatar de OguriCap Bot"></a>
 <br><strong>🌟 OguriCap Bot</strong><br><sub>Plugins, herramientas y administración para WhatsApp.</sub><br><a href="https://github.com/nyxora-labs/OguriCap-Bot">Explorar el proyecto ↗</a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/nyxora-labs/NyxLink"><img src="https://raw.githubusercontent.com/nyxora-labs/NyxLink/v5.3/assets/nyxlink_banner.png" width="100%" alt="NyxLink — Lavalink and NodeLink client"></a>
+<a href="https://github.com/nyxora-labs/NyxLink"><img src="https://raw.githubusercontent.com/nyxora-labs/NyxLink/v5.3/assets/readme-cover.webp" width="100%" alt="NyxLink — Lavalink and NodeLink client"></a>
 <br><strong>✦ NyxLink</strong><br><sub>Un cliente TypeScript para dos motores de audio.</sub><br><a href="https://github.com/nyxora-labs/NyxLink">Explorar el proyecto ↗</a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/nyxora-labs/MelodiaAPI"><img src="https://raw.githubusercontent.com/nyxora-labs/MelodiaAPI/main/assets/readme-hero.svg" width="100%" alt="MelodíaAPI — multi-provider developer API"></a>
+<a href="https://github.com/nyxora-labs/MelodiaAPI"><img src="https://raw.githubusercontent.com/nyxora-labs/MelodiaAPI/main/assets/readme-cover.webp" width="100%" alt="MelodíaAPI — multi-provider developer API"></a>
 <br><strong>♫ MelodíaAPI</strong><br><sub>Un punto de integración para bots y aplicaciones.</sub><br><a href="https://github.com/nyxora-labs/MelodiaAPI">Explorar el proyecto ↗</a>
 </td>
 </tr>
