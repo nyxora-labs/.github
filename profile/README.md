@@ -36,7 +36,7 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER"><img src="https://raw.githubusercontent.com/nyxora-labs/OBEY-YOUR-MASTER/main/assets/readme-hero.svg" width="100%" alt="OBEY — Discord community and shared music"></a>
+<a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER"><img src="https://raw.githubusercontent.com/nyxora-labs/OBEY-YOUR-MASTER/master/assets/readme-hero.svg" width="100%" alt="OBEY — Discord community and shared music"></a>
 <br><strong>♠ OBEY</strong><br><sub>Comunidad y música compartida en Discord.</sub><br><a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER">Explorar el proyecto ↗</a>
 </td>
 <td width="50%" align="center" valign="top">
@@ -46,7 +46,7 @@
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/nyxora-labs/NyxLink"><img src="https://raw.githubusercontent.com/nyxora-labs/NyxLink/dev/assets/readme-hero.svg" width="100%" alt="NyxLink — Lavalink and NodeLink client"></a>
+<a href="https://github.com/nyxora-labs/NyxLink"><img src="https://raw.githubusercontent.com/nyxora-labs/NyxLink/v5.3/assets/readme-hero.svg" width="100%" alt="NyxLink — Lavalink and NodeLink client"></a>
 <br><strong>✦ NyxLink</strong><br><sub>Un cliente TypeScript para dos motores de audio.</sub><br><a href="https://github.com/nyxora-labs/NyxLink">Explorar el proyecto ↗</a>
 </td>
 <td width="50%" align="center" valign="top">
