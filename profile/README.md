@@ -1,17 +1,15 @@
 <div align="center">
 
-<img src="./assets/nyxora-labs-hero.svg" alt="Nyxora Labs — Build together. Build better." width="100%">
+<img src="https://raw.githubusercontent.com/nyxora-labs/.github/main/profile/assets/nyxora-labs-hero.svg" alt="Nyxora Labs — Build together. Build better." width="100%">
 
 <p><strong>✦ ʙᴜɪʟᴅ ᴛᴏɢᴇᴛʜᴇʀ · ʙᴜɪʟᴅ ʙᴇᴛᴛᴇʀ ✦</strong><br>
 <sub>Software con propósito. Proyectos abiertos. Trabajo en equipo.</sub></p>
 
-<a href="#ecosistema">◈ Ecosistema</a>　·　<a href="#proyectos">⌘ Proyectos</a>　·　<a href="#colabora">✳ Colabora</a>　·　<a href="#english">EN</a>
+<a href="#ecosistema">◈ Ecosistema</a> · <a href="#proyectos">⌘ Proyectos</a> · <a href="#colabora">✳ Colabora</a> · <a href="#english">EN</a>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/OPEN%20SOURCE-181627?style=for-the-badge&logo=github&logoColor=c7b9ff" alt="Open source">
-<img src="https://img.shields.io/badge/BUILT%20IN%20THE%20OPEN-211a3a?style=for-the-badge&logo=githubsponsors&logoColor=c7b9ff" alt="Built in the open">
-<img src="https://img.shields.io/badge/FOUR%20PROJECTS-34285c?style=for-the-badge&logo=git&logoColor=ffffff" alt="Four projects">
+<p><strong>⌘ OPEN SOURCE</strong>　·　<strong>BUILT IN THE OPEN</strong>　·　<strong>FOUR PROJECTS</strong></p>
 
 </div>
 
@@ -26,7 +24,7 @@
 ## ◈ Ecosistema
 
 <div align="center">
-<img src="./assets/nyxora-ecosystem.svg" alt="Mapa visual de los cuatro proyectos de Nyxora Labs" width="100%">
+<img src="https://raw.githubusercontent.com/nyxora-labs/.github/main/profile/assets/nyxora-ecosystem.svg" alt="Mapa visual de los cuatro proyectos de Nyxora Labs" width="100%">
 <br><br>
 <a href="https://github.com/nyxora-labs/NyxLink"><img src="https://raw.githubusercontent.com/nyxora-labs/NyxLink/v5.3/assets/nyxlink-wave.svg" alt="Onda visual de NyxLink" width="600"></a>
 </div>
