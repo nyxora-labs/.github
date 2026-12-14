@@ -1,51 +1,102 @@
 <div align="center">
 
-<img src="./assets/nyxora-banner.svg" alt="NYXORA LABS — Build together. Build better." width="100%">
+<img src="./assets/nyxora-banner.svg" alt="Nyxora Labs — Build together. Build better." width="100%">
 
-[English](#english) · [Español](#español) · [Contributing](https://github.com/nyxora-labs/.github/blob/main/CONTRIBUTING.md)
+<p><strong>✦ ʙᴜɪʟᴅ ᴛᴏɢᴇᴛʜᴇʀ · ʙᴜɪʟᴅ ʙᴇᴛᴛᴇʀ ✦</strong><br>
+<sub>Software con propósito. Proyectos abiertos. Trabajo en equipo.</sub></p>
+
+<a href="#ecosistema">◈ Ecosistema</a>　·　<a href="#proyectos">⌘ Proyectos</a>　·　<a href="#colabora">✳ Colabora</a>　·　<a href="#english">EN</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/OPEN%20SOURCE-181627?style=for-the-badge&logo=github&logoColor=c7b9ff" alt="Open source">
+<img src="https://img.shields.io/badge/BUILT%20IN%20THE%20OPEN-211a3a?style=for-the-badge&logo=githubsponsors&logoColor=c7b9ff" alt="Built in the open">
+<img src="https://img.shields.io/badge/FOUR%20PROJECTS-34285c?style=for-the-badge&logo=git&logoColor=ffffff" alt="Four projects">
 
 </div>
 
-## English
+---
 
-**NYXORA LABS** is a collaborative software development organization focused on open-source projects, developer tools, automation and audio infrastructure.
+> ### ✦ Hola, somos Nyxora Labs
+>
+> Un colectivo independiente que reúne **bots, herramientas para desarrolladores, automatización e infraestructura de audio**.
+>
+> Construimos proyectos en público, aprendemos mientras avanzamos y cuidamos que cada aporte sea entendible, útil y mantenible. Cada proyecto tiene su propio propósito y ritmo.
 
-We welcome developers who want to learn, contribute and build maintainable software together. Contributions are voluntary and based on each contributor's availability and interests.
+## ◈ Ecosistema
 
-### Project ecosystem
+<div align="center">
+<img src="./assets/nyxora-ecosystem.svg" alt="Mapa visual de los cuatro proyectos de Nyxora Labs" width="100%">
+</div>
 
-| Project | Focus |
-| :-- | :-- |
-| [**OBEY**](https://github.com/SebasLoadJs/OBEY-YOUR-MASTER) | Discord applications and music experience |
-| [**OguriCap-Bot**](https://github.com/SebasLoadJs/OguriCap-Bot) | WhatsApp automation and bot features |
-| [**Nyxlink**](https://github.com/SebasLoadJs/NyxLink) | Audio client library and backend integration |
-| [**MelodíaAPI**](https://github.com/SebasLoadJs/MelodiaAPI) | Multi-provider API and developer tools |
+## ⌘ Proyectos
 
-These projects currently live in their existing repositories; this profile provides a common starting point.
+| Proyecto | Qué estamos construyendo | Explorar |
+|:--|:--|:--:|
+| **OBEY** | Experiencia de música y comunidad para Discord, con bot y web player. | [Abrir repo ↗](https://github.com/SebasLoadJs/OBEY-YOUR-MASTER) |
+| **OguriCap Bot** | Bot modular de WhatsApp con plugins, panel web y herramientas de administración. | [Abrir repo ↗](https://github.com/SebasLoadJs/OguriCap-Bot) |
+| **NyxLink** | Cliente TypeScript para integrar Lavalink v4 y NodeLink en bots de música. | [Abrir repo ↗](https://github.com/SebasLoadJs/NyxLink) |
+| **MelodíaAPI** | Plataforma multi-proveedor de APIs, SDK y tareas multimedia para bots y aplicaciones. | [Abrir repo ↗](https://github.com/SebasLoadJs/MelodiaAPI) |
 
-### How we work
+<p align="center">
+  <a href="https://github.com/SebasLoadJs/OBEY-YOUR-MASTER"><img src="https://img.shields.io/github/stars/SebasLoadJs/OBEY-YOUR-MASTER?style=flat-square&label=OBEY%20stars&color=8b78d8" alt="Stars de OBEY"></a>
+  <a href="https://github.com/SebasLoadJs/OguriCap-Bot"><img src="https://img.shields.io/github/stars/SebasLoadJs/OguriCap-Bot?style=flat-square&label=OguriCap%20stars&color=8b78d8" alt="Stars de OguriCap Bot"></a>
+  <a href="https://github.com/SebasLoadJs/NyxLink"><img src="https://img.shields.io/github/stars/SebasLoadJs/NyxLink?style=flat-square&label=NyxLink%20stars&color=8b78d8" alt="Stars de NyxLink"></a>
+  <a href="https://github.com/SebasLoadJs/MelodiaAPI"><img src="https://img.shields.io/github/stars/SebasLoadJs/MelodiaAPI?style=flat-square&label=Melod%C3%ADaAPI%20stars&color=8b78d8" alt="Stars de MelodíaAPI"></a>
+</p>
 
-- Choose a project and discuss a scoped issue before implementation.
-- Keep changes readable, testable and documented.
-- Review pull requests together; protect credentials and user data.
-- Respect different skill levels, schedules and commitments.
+<sub>Los indicadores se actualizan desde GitHub. Los repositorios están en proceso de integrarse a la organización.</sub>
 
-## Español
+## ✳ Cómo colaboramos
 
-**NYXORA LABS** es una organización colaborativa de desarrollo de software centrada en proyectos de código abierto, herramientas para desarrolladores, automatización e infraestructura de audio.
+- **Primero entendemos el contexto.** Revisamos el README, las guías y el alcance del issue antes de cambiar código.
+- **Trabajamos en cambios pequeños.** Cada PR explica qué cambia, cómo se verificó y qué queda pendiente.
+- **Cuidamos la seguridad.** Nunca subimos tokens, sesiones, claves ni datos privados.
+- **Respetamos el ritmo de cada persona.** La colaboración es voluntaria y coordinada según disponibilidad, experiencia e interés.
+- **Aprendemos en equipo.** Las revisiones deben explicar y ayudar; no son solo una aprobación.
 
-Buscamos construir software mantenible y aprender en equipo. Las contribuciones son voluntarias y se adaptan a la disponibilidad e intereses de cada persona.
+## ↗ ¿Querés sumarte?
 
-### Participa
+Elegí un proyecto, mirá sus issues y contanos qué te gustaría aportar. Antes de empezar, acordamos el alcance y quién puede acompañarte.
 
-Elige uno de los proyectos de la tabla, revisa sus issues y coordina una tarea con el equipo antes de comenzar. Priorizamos la comunicación, la revisión de código, las pruebas y la seguridad.
+<p align="center">
+  <a href="https://github.com/nyxora-labs/.github/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/✳%20GUÍA%20DE%20CONTRIBUCIÓN-5c49a8?style=for-the-badge" alt="Leer la guía de contribución"></a>
+  <a href="https://github.com/nyxora-labs/.github/blob/main/CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/♥%20CÓDIGO%20DE%20CONDUCTA-34285c?style=for-the-badge" alt="Leer el código de conducta"></a>
+  <a href="https://github.com/nyxora-labs/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/⚿%20SEGURIDAD-211a3a?style=for-the-badge" alt="Leer la política de seguridad"></a>
+</p>
+
+<details id="english">
+<summary><strong>🇬🇧 English — Nyxora Labs</strong></summary>
+
+### Build together. Build better.
+
+Nyxora Labs is an independent developer collective working on **bots, developer tools, automation and audio infrastructure**.
+
+We build in the open, learn as we go, and value contributions that are understandable, useful and maintainable. Each project has its own purpose and pace.
+
+| Project | Focus | Repository |
+|:--|:--|:--:|
+| **OBEY** | A Discord music and community experience, with a bot and web player. | [Explore ↗](https://github.com/SebasLoadJs/OBEY-YOUR-MASTER) |
+| **OguriCap Bot** | A modular WhatsApp bot with plugins, a web panel and administration tools. | [Explore ↗](https://github.com/SebasLoadJs/OguriCap-Bot) |
+| **NyxLink** | A TypeScript client for integrating Lavalink v4 and NodeLink with music bots. | [Explore ↗](https://github.com/SebasLoadJs/NyxLink) |
+| **MelodíaAPI** | A multi-provider API platform, SDK and media jobs for bots and applications. | [Explore ↗](https://github.com/SebasLoadJs/MelodiaAPI) |
+
+### Contributing
+
+Choose a project, review its issues and tell us what you would like to work on. We agree on scope and support before implementation. Contributions are voluntary and depend on each person's availability, experience and interests.
+
+- Read the [contribution guide](https://github.com/nyxora-labs/.github/blob/main/CONTRIBUTING.md).
+- Follow the [code of conduct](https://github.com/nyxora-labs/.github/blob/main/CODE_OF_CONDUCT.md).
+- Report security issues privately using the process in [SECURITY.md](https://github.com/nyxora-labs/.github/blob/main/SECURITY.md).
+
+</details>
 
 ---
 
 <div align="center">
 
-**Build together. Build better.**
+**NYXORA LABS**　·　*Build together. Build better.*
 
-[Contribution guide](https://github.com/nyxora-labs/.github/blob/main/CONTRIBUTING.md) · [Code of conduct](https://github.com/nyxora-labs/.github/blob/main/CODE_OF_CONDUCT.md) · [Security](https://github.com/nyxora-labs/.github/blob/main/SECURITY.md)
+<sub>Ideas in motion. Code with care. ✨</sub>
 
 </div>
