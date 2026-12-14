@@ -1,25 +1,24 @@
+<p align="center"><img src="assets/nyxora-labs-hero.svg" width="100%" alt="Nyxora Labs: software abierto para comunidades y desarrolladores"></p>
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nyxora-labs/.github/main/profile/assets/nyxora-labs-hero.svg" alt="Nyxora Labs — Build together. Build better." width="100%">
+<h1>✦ NYXORA LABS</h1>
 
-<p><strong>✦ ʙᴜɪʟᴅ ᴛᴏɢᴇᴛʜᴇʀ · ʙᴜɪʟᴅ ʙᴇᴛᴛᴇʀ ✦</strong><br>
-<sub>Software con propósito. Proyectos abiertos. Trabajo en equipo.</sub></p>
+<sub>ʙᴜɪʟᴅ ᴛᴏɢᴇᴛʜᴇʀ　/　ʙᴜɪʟᴅ ʙᴇᴛᴛᴇʀ</sub>
 
-<a href="#ecosistema">◈ Ecosistema</a> · <a href="#proyectos">⌘ Proyectos</a> · <a href="#colabora">✳ Colabora</a> · <a href="#english">EN</a>
+<h3>Cuatro proyectos. Diferentes ideas. Un lugar para construirlas.</h3>
 
-<br><br>
+<p>Bots de Discord y WhatsApp, un cliente de audio y una API para aplicaciones.</p>
 
-<p><strong>⌘ OPEN SOURCE</strong>　·　<strong>BUILT IN THE OPEN</strong>　·　<strong>FOUR PROJECTS</strong></p>
+<strong><a href="#proyectos">EXPLORÁ LOS PROYECTOS ↓</a></strong>　·　<strong><a href="#empezar">EMPEZÁ POR ACÁ ↓</a></strong>　·　<strong><a href="#colabora">COLABORÁ ↓</a></strong>
 
 </div>
 
 ---
 
-> ### ✦ Hola, somos Nyxora Labs
->
-> Un colectivo independiente que reúne **bots, herramientas para desarrolladores, automatización e infraestructura de audio**.
->
-> Construimos proyectos en público, aprendemos mientras avanzamos y cuidamos que cada aporte sea entendible, útil y mantenible. Cada proyecto tiene su propio propósito y ritmo.
+| `01` COMUNIDAD | `02` AUDIO | `03` HERRAMIENTAS |
+| :-- | :-- | :-- |
+| OBEY y OguriCap crean experiencias dentro de Discord y WhatsApp. | NyxLink conecta bots musicales con Lavalink y NodeLink. | MelodíaAPI organiza rutas, proveedores y trabajos multimedia. |
 
 ## ◈ Ecosistema
 
@@ -29,6 +28,7 @@
 <a href="https://github.com/nyxora-labs/NyxLink"><img src="https://raw.githubusercontent.com/nyxora-labs/NyxLink/v5.3/assets/nyxlink-wave.svg" alt="Onda visual de NyxLink" width="600"></a>
 </div>
 
+<a id="proyectos"></a>
 ## ⌘ Proyectos
 
 <table>
@@ -71,7 +71,8 @@
 - **Respetamos el ritmo de cada persona.** La colaboración es voluntaria y coordinada según disponibilidad, experiencia e interés.
 - **Aprendemos en equipo.** Las revisiones deben explicar y ayudar; no son solo una aprobación.
 
-## ⌁ Empezá por el proyecto que te interesa
+<a id="empezar"></a>
+## ↗ Empezá por el proyecto que te interesa
 
 | Quiero… | Entrar por… | Primer paso |
 | :-- | :-- | :-- |
@@ -80,6 +81,7 @@
 | Gestionar un bot de WhatsApp | [OguriCap Bot](https://github.com/nyxora-labs/OguriCap-Bot) | Abrí la guía de instalación y vinculá un dispositivo de prueba. |
 | Integrar búsquedas y multimedia | [MelodíaAPI](https://github.com/nyxora-labs/MelodiaAPI) | Levantá la API y explorá la referencia interactiva. |
 
+<a id="colabora"></a>
 ## ✳ Colabora
 
 Elegí un proyecto, mirá sus issues y contanos qué te gustaría aportar. Antes de empezar, acordamos el alcance y quién puede acompañarte.
