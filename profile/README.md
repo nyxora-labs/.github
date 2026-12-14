@@ -1,32 +1,18 @@
-<p align="center"><img src="assets/nyxora-labs-hero.svg" width="100%" alt="Nyxora Labs: software abierto para comunidades y desarrolladores"></p>
-
+<p align="center"><img src="assets/nyxora-labs-hero.svg" width="100%" alt="Nyxora Labs, proyectos abiertos de bots, audio y herramientas"></p>
 <div align="center">
-
 <h1>✦ NYXORA LABS</h1>
-
-<sub>ʙᴜɪʟᴅ ᴛᴏɢᴇᴛʜᴇʀ　/　ʙᴜɪʟᴅ ʙᴇᴛᴛᴇʀ</sub>
-
-<h3>Cuatro proyectos. Diferentes ideas. Un lugar para construirlas.</h3>
-
-<p>Bots de Discord y WhatsApp, un cliente de audio y una API para aplicaciones.</p>
-
-<strong><a href="#proyectos">EXPLORÁ LOS PROYECTOS ↓</a></strong>　·　<strong><a href="#empezar">EMPEZÁ POR ACÁ ↓</a></strong>　·　<strong><a href="#colabora">COLABORÁ ↓</a></strong>
-
+<p><strong>Ideas que pasan del chat al código.</strong></p>
+<p>Desarrollamos bots para comunidades, herramientas para integraciones y software de audio abierto.</p>
+<p><a href="#proyectos">Explorar proyectos</a> · <a href="#empezar">Elegir por dónde empezar</a> · <a href="#colabora">Colaborar</a></p>
 </div>
 
 ---
 
-| `01` COMUNIDAD | `02` AUDIO | `03` HERRAMIENTAS |
-| :-- | :-- | :-- |
-| OBEY y OguriCap crean experiencias dentro de Discord y WhatsApp. | NyxLink conecta bots musicales con Lavalink y NodeLink. | MelodíaAPI organiza rutas, proveedores y trabajos multimedia. |
+## Encontrá tu lugar
 
-## ◈ Ecosistema
+**¿Querés crear un bot musical?** Empezá por [NyxLink](https://github.com/nyxora-labs/NyxLink). **¿Querés usar uno en tu comunidad?** Conocé [OBEY](https://github.com/nyxora-labs/OBEY-YOUR-MASTER) en Discord u [OguriCap](https://github.com/nyxora-labs/OguriCap-Bot) en WhatsApp. **¿Necesitás rutas para un bot?** Explorá [MelodíaAPI](https://github.com/nyxora-labs/MelodiaAPI).
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/nyxora-labs/.github/main/profile/assets/nyxora-ecosystem.svg" alt="Mapa visual de los cuatro proyectos de Nyxora Labs" width="100%">
-<br><br>
-<a href="https://github.com/nyxora-labs/NyxLink"><img src="https://raw.githubusercontent.com/nyxora-labs/NyxLink/v5.3/assets/nyxlink-wave.svg" alt="Onda visual de NyxLink" width="600"></a>
-</div>
+<p align="center"><img src="assets/nyxora-ecosystem.svg" width="100%" alt="Relación entre los cuatro proyectos de Nyxora Labs"></p>
 
 <a id="proyectos"></a>
 ## ⌘ Proyectos
@@ -38,13 +24,13 @@
 <br><strong>♠ OBEY</strong><br><sub>Comunidad y música compartida en Discord.</sub><br><a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER">Explorar el proyecto ↗</a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://raw.githubusercontent.com/nyxora-labs/OguriCap-Bot/main/frontend-next/public/oguricap-avatar.png" width="150" alt="Avatar de OguriCap Bot"></a>
+<a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://raw.githubusercontent.com/nyxora-labs/OguriCap-Bot/main/assets/readme-chat.svg" width="100%" alt="Avatar de OguriCap Bot"></a>
 <br><strong>🌟 OguriCap Bot</strong><br><sub>Plugins, herramientas y administración para WhatsApp.</sub><br><a href="https://github.com/nyxora-labs/OguriCap-Bot">Explorar el proyecto ↗</a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/nyxora-labs/NyxLink"><img src="https://raw.githubusercontent.com/nyxora-labs/NyxLink/v5.3/assets/readme-hero.svg" width="100%" alt="NyxLink — Lavalink and NodeLink client"></a>
+<a href="https://github.com/nyxora-labs/NyxLink"><img src="https://raw.githubusercontent.com/nyxora-labs/NyxLink/v5.3/assets/nyxlink_banner.png" width="100%" alt="NyxLink — Lavalink and NodeLink client"></a>
 <br><strong>✦ NyxLink</strong><br><sub>Un cliente TypeScript para dos motores de audio.</sub><br><a href="https://github.com/nyxora-labs/NyxLink">Explorar el proyecto ↗</a>
 </td>
 <td width="50%" align="center" valign="top">
