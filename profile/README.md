@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/nyxora-banner.svg" alt="Nyxora Labs — Build together. Build better." width="100%">
+<img src="./assets/nyxora-labs-hero.svg" alt="Nyxora Labs — Build together. Build better." width="100%">
 
 <p><strong>✦ ʙᴜɪʟᴅ ᴛᴏɢᴇᴛʜᴇʀ · ʙᴜɪʟᴅ ʙᴇᴛᴛᴇʀ ✦</strong><br>
 <sub>Software con propósito. Proyectos abiertos. Trabajo en equipo.</sub></p>
@@ -33,12 +33,28 @@
 
 ## ⌘ Proyectos
 
-| Proyecto | Qué estamos construyendo | Explorar |
-|:--|:--|:--:|
-| **OBEY** | Experiencia de música y comunidad para Discord, con bot y web player. | [Abrir repo ↗](https://github.com/nyxora-labs/OBEY-YOUR-MASTER) |
-| **OguriCap Bot** | Bot modular de WhatsApp con plugins, panel web y herramientas de administración. | [Abrir repo ↗](https://github.com/nyxora-labs/OguriCap-Bot) |
-| **NyxLink** | Cliente TypeScript para integrar Lavalink v4 y NodeLink en bots de música. | [Abrir repo ↗](https://github.com/nyxora-labs/NyxLink) |
-| **MelodíaAPI** | Plataforma multi-proveedor de APIs, SDK y tareas multimedia para bots y aplicaciones. | [Abrir repo ↗](https://github.com/nyxora-labs/MelodiaAPI) |
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER"><img src="https://raw.githubusercontent.com/nyxora-labs/OBEY-YOUR-MASTER/main/assets/readme-hero.svg" width="100%" alt="OBEY — Discord community and shared music"></a>
+<br><strong>♠ OBEY</strong><br><sub>Comunidad y música compartida en Discord.</sub><br><a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER">Explorar el proyecto ↗</a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://raw.githubusercontent.com/nyxora-labs/OguriCap-Bot/master/assets/readme-hero.svg" width="100%" alt="OguriCap Bot — WhatsApp automation"></a>
+<br><strong>🌟 OguriCap Bot</strong><br><sub>Plugins, herramientas y administración para WhatsApp.</sub><br><a href="https://github.com/nyxora-labs/OguriCap-Bot">Explorar el proyecto ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/nyxora-labs/NyxLink"><img src="https://raw.githubusercontent.com/nyxora-labs/NyxLink/dev/assets/readme-hero.svg" width="100%" alt="NyxLink — Lavalink and NodeLink client"></a>
+<br><strong>✦ NyxLink</strong><br><sub>Un cliente TypeScript para dos motores de audio.</sub><br><a href="https://github.com/nyxora-labs/NyxLink">Explorar el proyecto ↗</a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/nyxora-labs/MelodiaAPI"><img src="https://raw.githubusercontent.com/nyxora-labs/MelodiaAPI/main/assets/readme-hero.svg" width="100%" alt="MelodíaAPI — multi-provider developer API"></a>
+<br><strong>♫ MelodíaAPI</strong><br><sub>Un punto de integración para bots y aplicaciones.</sub><br><a href="https://github.com/nyxora-labs/MelodiaAPI">Explorar el proyecto ↗</a>
+</td>
+</tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER"><img src="https://img.shields.io/github/stars/nyxora-labs/OBEY-YOUR-MASTER?style=flat-square&label=OBEY%20stars&color=8b78d8" alt="Stars de OBEY"></a>
