@@ -41,10 +41,10 @@
 | **MelodíaAPI** | Plataforma multi-proveedor de APIs, SDK y tareas multimedia para bots y aplicaciones. | [Abrir repo ↗](https://github.com/nyxora-labs/MelodiaAPI) |
 
 <p align="center">
-  <a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER"><img src="https://img.shields.io/github/stars/SebasLoadJs/OBEY-YOUR-MASTER?style=flat-square&label=OBEY%20stars&color=8b78d8" alt="Stars de OBEY"></a>
-  <a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://img.shields.io/github/stars/SebasLoadJs/OguriCap-Bot?style=flat-square&label=OguriCap%20stars&color=8b78d8" alt="Stars de OguriCap Bot"></a>
-  <a href="https://github.com/nyxora-labs/NyxLink"><img src="https://img.shields.io/github/stars/SebasLoadJs/NyxLink?style=flat-square&label=NyxLink%20stars&color=8b78d8" alt="Stars de NyxLink"></a>
-  <a href="https://github.com/nyxora-labs/MelodiaAPI"><img src="https://img.shields.io/github/stars/SebasLoadJs/MelodiaAPI?style=flat-square&label=Melod%C3%ADaAPI%20stars&color=8b78d8" alt="Stars de MelodíaAPI"></a>
+  <a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER"><img src="https://img.shields.io/github/stars/nyxora-labs/OBEY-YOUR-MASTER?style=flat-square&label=OBEY%20stars&color=8b78d8" alt="Stars de OBEY"></a>
+  <a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://img.shields.io/github/stars/nyxora-labs/OguriCap-Bot?style=flat-square&label=OguriCap%20stars&color=8b78d8" alt="Stars de OguriCap Bot"></a>
+  <a href="https://github.com/nyxora-labs/NyxLink"><img src="https://img.shields.io/github/stars/nyxora-labs/NyxLink?style=flat-square&label=NyxLink%20stars&color=8b78d8" alt="Stars de NyxLink"></a>
+  <a href="https://github.com/nyxora-labs/MelodiaAPI"><img src="https://img.shields.io/github/stars/nyxora-labs/MelodiaAPI?style=flat-square&label=Melod%C3%ADaAPI%20stars&color=8b78d8" alt="Stars de MelodíaAPI"></a>
 </p>
 
 <sub>Los indicadores se actualizan desde GitHub. Los cuatro proyectos ya forman parte de Nyxora Labs.</sub>
