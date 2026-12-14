@@ -27,25 +27,27 @@
 
 <div align="center">
 <img src="./assets/nyxora-ecosystem.svg" alt="Mapa visual de los cuatro proyectos de Nyxora Labs" width="100%">
+<br><br>
+<a href="https://github.com/nyxora-labs/NyxLink"><img src="https://raw.githubusercontent.com/nyxora-labs/NyxLink/v5.3/assets/nyxlink-wave.svg" alt="Onda visual de NyxLink" width="600"></a>
 </div>
 
 ## ⌘ Proyectos
 
 | Proyecto | Qué estamos construyendo | Explorar |
 |:--|:--|:--:|
-| **OBEY** | Experiencia de música y comunidad para Discord, con bot y web player. | [Abrir repo ↗](https://github.com/SebasLoadJs/OBEY-YOUR-MASTER) |
-| **OguriCap Bot** | Bot modular de WhatsApp con plugins, panel web y herramientas de administración. | [Abrir repo ↗](https://github.com/SebasLoadJs/OguriCap-Bot) |
-| **NyxLink** | Cliente TypeScript para integrar Lavalink v4 y NodeLink en bots de música. | [Abrir repo ↗](https://github.com/SebasLoadJs/NyxLink) |
-| **MelodíaAPI** | Plataforma multi-proveedor de APIs, SDK y tareas multimedia para bots y aplicaciones. | [Abrir repo ↗](https://github.com/SebasLoadJs/MelodiaAPI) |
+| **OBEY** | Experiencia de música y comunidad para Discord, con bot y web player. | [Abrir repo ↗](https://github.com/nyxora-labs/OBEY-YOUR-MASTER) |
+| **OguriCap Bot** | Bot modular de WhatsApp con plugins, panel web y herramientas de administración. | [Abrir repo ↗](https://github.com/nyxora-labs/OguriCap-Bot) |
+| **NyxLink** | Cliente TypeScript para integrar Lavalink v4 y NodeLink en bots de música. | [Abrir repo ↗](https://github.com/nyxora-labs/NyxLink) |
+| **MelodíaAPI** | Plataforma multi-proveedor de APIs, SDK y tareas multimedia para bots y aplicaciones. | [Abrir repo ↗](https://github.com/nyxora-labs/MelodiaAPI) |
 
 <p align="center">
-  <a href="https://github.com/SebasLoadJs/OBEY-YOUR-MASTER"><img src="https://img.shields.io/github/stars/SebasLoadJs/OBEY-YOUR-MASTER?style=flat-square&label=OBEY%20stars&color=8b78d8" alt="Stars de OBEY"></a>
-  <a href="https://github.com/SebasLoadJs/OguriCap-Bot"><img src="https://img.shields.io/github/stars/SebasLoadJs/OguriCap-Bot?style=flat-square&label=OguriCap%20stars&color=8b78d8" alt="Stars de OguriCap Bot"></a>
-  <a href="https://github.com/SebasLoadJs/NyxLink"><img src="https://img.shields.io/github/stars/SebasLoadJs/NyxLink?style=flat-square&label=NyxLink%20stars&color=8b78d8" alt="Stars de NyxLink"></a>
-  <a href="https://github.com/SebasLoadJs/MelodiaAPI"><img src="https://img.shields.io/github/stars/SebasLoadJs/MelodiaAPI?style=flat-square&label=Melod%C3%ADaAPI%20stars&color=8b78d8" alt="Stars de MelodíaAPI"></a>
+  <a href="https://github.com/nyxora-labs/OBEY-YOUR-MASTER"><img src="https://img.shields.io/github/stars/SebasLoadJs/OBEY-YOUR-MASTER?style=flat-square&label=OBEY%20stars&color=8b78d8" alt="Stars de OBEY"></a>
+  <a href="https://github.com/nyxora-labs/OguriCap-Bot"><img src="https://img.shields.io/github/stars/SebasLoadJs/OguriCap-Bot?style=flat-square&label=OguriCap%20stars&color=8b78d8" alt="Stars de OguriCap Bot"></a>
+  <a href="https://github.com/nyxora-labs/NyxLink"><img src="https://img.shields.io/github/stars/SebasLoadJs/NyxLink?style=flat-square&label=NyxLink%20stars&color=8b78d8" alt="Stars de NyxLink"></a>
+  <a href="https://github.com/nyxora-labs/MelodiaAPI"><img src="https://img.shields.io/github/stars/SebasLoadJs/MelodiaAPI?style=flat-square&label=Melod%C3%ADaAPI%20stars&color=8b78d8" alt="Stars de MelodíaAPI"></a>
 </p>
 
-<sub>Los indicadores se actualizan desde GitHub. Los repositorios están en proceso de integrarse a la organización.</sub>
+<sub>Los indicadores se actualizan desde GitHub. Los cuatro proyectos ya forman parte de Nyxora Labs.</sub>
 
 ## ✳ Cómo colaboramos
 
@@ -76,10 +78,10 @@ We build in the open, learn as we go, and value contributions that are understan
 
 | Project | Focus | Repository |
 |:--|:--|:--:|
-| **OBEY** | A Discord music and community experience, with a bot and web player. | [Explore ↗](https://github.com/SebasLoadJs/OBEY-YOUR-MASTER) |
-| **OguriCap Bot** | A modular WhatsApp bot with plugins, a web panel and administration tools. | [Explore ↗](https://github.com/SebasLoadJs/OguriCap-Bot) |
-| **NyxLink** | A TypeScript client for integrating Lavalink v4 and NodeLink with music bots. | [Explore ↗](https://github.com/SebasLoadJs/NyxLink) |
-| **MelodíaAPI** | A multi-provider API platform, SDK and media jobs for bots and applications. | [Explore ↗](https://github.com/SebasLoadJs/MelodiaAPI) |
+| **OBEY** | A Discord music and community experience, with a bot and web player. | [Explore ↗](https://github.com/nyxora-labs/OBEY-YOUR-MASTER) |
+| **OguriCap Bot** | A modular WhatsApp bot with plugins, a web panel and administration tools. | [Explore ↗](https://github.com/nyxora-labs/OguriCap-Bot) |
+| **NyxLink** | A TypeScript client for integrating Lavalink v4 and NodeLink with music bots. | [Explore ↗](https://github.com/nyxora-labs/NyxLink) |
+| **MelodíaAPI** | A multi-provider API platform, SDK and media jobs for bots and applications. | [Explore ↗](https://github.com/nyxora-labs/MelodiaAPI) |
 
 ### Contributing
 
